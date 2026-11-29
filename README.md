@@ -5,7 +5,18 @@
 ---
 
 ## 👨‍💻 Creator / Credit
-- **Developer / Creator:** [nopalodon](https://github.com)
+- **Developer / Creator:** [nopalodon](https://github.com/mnopa2020-hash)
+
+---
+
+## 📥 Download & Installation
+
+You can download and install the app directly on your Android device:
+
+1. Go to the [Releases](../../releases) page of this repository.
+2. Download the latest **`app-debug.apk`** (or `app-release.apk`) file.
+3. Open the downloaded APK on your Android phone and tap **Install** (if Google Play Protect prompts a warning, tap *More details* -> *Install anyway*).
+4. **Default PIN:** `1234` (You can change it anytime inside the app).
 
 ---
 
@@ -16,10 +27,10 @@
    - Easily change your vault PIN anytime inside the app.
 
 2. **📂 100% Offline & Local Storage**
-   - All data and document attachments are stored securely and locally on your device (`Brankas Offline • Lokal di Perangkat`). No cloud sync required for maximum privacy.
+   - All data and document attachments are stored securely and locally on your device (`Offline Vault • Local on Device`). No cloud sync required for maximum privacy.
 
 3. **👥 Family Members Management**
-   - Organize documents by family members (e.g., Father, Mother, etc.) with custom initial avatar badges.
+   - Organize documents by family members with custom initial avatar badges.
    - Filter documents instantly per family member.
 
 4. **📑 Clean Document Categories**
@@ -47,12 +58,3 @@
 - **Architecture:** MVVM (Model-View-ViewModel) + StateFlow
 - **Security:** AndroidX BiometricPrompt
 - **Image Loading:** Coil Compose
-
----
-
-## 🚀 Getting Started & Installation
-
-1. Clone or download this repository.
-2. Open the project in **Android Studio**.
-3. Build the APK via **Build > Build Bundle(s) / APK(s) > Build APK(s)**.
-4. Install `app-debug.apk` on your Android device (minSdk 26+).
