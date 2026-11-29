@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "856589283697",
+    "project_id": "com-nopal-archivefile-1cf92",
+    "storage_bucket": "com-nopal-archivefile-1cf92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856589283697:android:67094201462758dfe646d0",
+        "android_client_info": {
+          "package_name": "com.nopal.archivefile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYRhJIPDJiSMQ7xV0RO_eUuIMD8IL2k_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
